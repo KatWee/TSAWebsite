@@ -6,7 +6,9 @@ import Grid from '@mui/material/Grid';
 
 import Logo from "../assets/WhiteVertical.png";
 import Event from '../assets/career.webp';
-
+import ChefChoice from '../assets/chefsChoice.png';
+import LionBrand from '../assets/lionBrand.png';
+import Consulate from '../assets/Consulate.jpg';
 
 import NavBar from "../components/NavBar"
 import SocialButton from '../components/SocialButton';
@@ -44,13 +46,13 @@ function Home() {
             textAlign: 'center',
             mt: 3,
         }}>
-            <Typography sx={{ 
-                color: 'var(--primary-color)', 
+            <Typography sx={{
+                color: 'var(--primary-color)',
                 fontWeight: 'bold !important',
                 typography: { sm: 'h3', xs: 'h5' }
             }}>Our Social Media Links</Typography>
-            <Stack direction="row" spacing={2} sx={{
-                mt: 2, justifyContent: 'center'
+            <Stack direction="row" spacing={1} sx={{
+                mt: 2, justifyContent: 'center', mx: 1
             }}>
                 <SocialButton name="Facebook" link="https://www.facebook.com/ThaiStudentsAssociationNSW/" />
                 <SocialButton name="Instagram" link="https://www.instagram.com/tsa_nsw/" />
@@ -64,8 +66,8 @@ function Home() {
             textAlign: 'center',
             mt: 3,
         }}>
-            <Typography variant="h3" sx={{ 
-                color: 'var(--primary-color)', 
+            <Typography variant="h3" sx={{
+                color: 'var(--primary-color)',
                 fontWeight: 'bold !important',
                 typography: { sm: 'h3', xs: 'h5' }
             }}>Our Upcoming Event</Typography>
@@ -76,7 +78,7 @@ function Home() {
                         <Box
                             component="img"
                             sx={{
-                                width: { xs: "300px", sm: "60%", md: "60%" },
+                                width: { xs: "80%", sm: "60%", lg: "80%" },
                                 height: "auto",
                                 borderRadius: '30px',
                                 border: '1px solid var(--primary-color)',
@@ -86,16 +88,16 @@ function Home() {
                             src={Event}
                         />
                     </Grid>
-                    <Grid size={{xs:12, lg:5}} sx={{ justifyContent: { xs: 'center', lg: 'left' }, display: 'flex', textAlign: 'left' }}>
-                        <Stack spacing={2} sx={{mx: 3}}>
+                    <Grid size={{ xs: 12, lg: 5 }} sx={{ justifyContent: { xs: 'center', lg: 'left' }, display: 'flex', textAlign: 'left' }}>
+                        <Stack spacing={2} sx={{ mx: 3 }}>
                             <Typography sx={{ color: 'var(--primary-color)', fontWeight: 'bold !important', typography: { sm: 'h4', xs: 'h5' } }}>TSA NSW Career Day</Typography>
                             <Stack direction="row" spacing={1} sx={{ color: 'var(--secondary-color)', fontWeight: 'bold' }}
                                 divider={<Divider orientation="vertical" flexItem />}
                             >
                                 <AccessTimeIcon fontSize="large" />
                                 <Stack>
-                                    <Typography sx={{typography: { sm: 'h4', xs: 'h5' }}}>May 19, 2026</Typography>
-                                    <Typography sx={{typography: { sm: 'h4', xs: 'h5' }}}>13:00 – 17:00</Typography>
+                                    <Typography sx={{ typography: { sm: 'h4', xs: 'h5' } }}>May 19, 2026</Typography>
+                                    <Typography sx={{ typography: { sm: 'h4', xs: 'h5' } }}>13:00 – 17:00</Typography>
                                 </Stack>
 
                             </Stack>
@@ -104,8 +106,8 @@ function Home() {
                             >
                                 <PlaceIcon fontSize="large" />
                                 <Stack>
-                                    <Typography sx={{typography: { sm: 'h4', xs: 'h5' }}}>Macquarie University City Campus</Typography>
-                                    <Typography sx={{typography: { sm: 'h5', xs: 'h6' }}}>Level 24, Angel Place</Typography>
+                                    <Typography sx={{ typography: { sm: 'h4', xs: 'h5' } }}>Macquarie University City Campus</Typography>
+                                    <Typography sx={{ typography: { sm: 'h5', xs: 'h6' } }}>Level 24, Angel Place</Typography>
                                 </Stack>
                             </Stack>
                             <Stack direction="row" spacing={1} sx={{ textAlign: 'center' }}>
@@ -117,7 +119,7 @@ function Home() {
                                             mx: 4,
                                         }}
                                     >
-                                        <Typography sx={{ fontWeight: 'bold',typography: { sm: 'h4', xs: 'body1' } }}>Get Ticket Here</Typography>
+                                        <Typography sx={{ fontWeight: 'bold', typography: { sm: 'h4', xs: 'body1' } }}>Get Ticket Here</Typography>
                                     </Button>
                                     <Typography sx={{ color: 'var(--primary-color)', typography: { sm: 'h5', xs: 'body1' } }}>Free Admission</Typography>
                                 </Stack>
@@ -129,11 +131,69 @@ function Home() {
         </Box>
 
 
-        <Box>
-            <Stack sx={{ color: 'var(--highlight-color)', textAlign: 'left', my: 5, mx: 20 }} >
-                <Typography variant="h4">TSA NSW</Typography>
-                <Typography variant="h4" sx={{fontWeight: 'bold'}}>Principal Sponsors</Typography>
-            </Stack>
+        <Box sx={{
+            backgroundColor: "white",
+            textAlign: 'center',
+            pt: 3
+        }}>
+            <Typography variant="h3" sx={{
+                color: 'var(--highlight-color)',
+                fontWeight: 'bold !important',
+                typography: { sm: 'h3', xs: 'h5' },
+            }}>
+                Principal Sponsors
+            </Typography>
+
+            <Grid container direction="row" sx={{ alignItems: 'center', justifyContent: 'center', }} rowSpacing={2}>
+                <Grid size={{ xs: 6, lg: 2 }}>
+                    <Box
+                        component="img"
+                        sx={{
+                            width: { xs: "120px", sm: "180px" },
+                            height: "auto",
+                        }}
+                        src={ChefChoice}
+                    />
+                </Grid>
+                <Grid size={{ xs: 6, lg: 2 }}>
+                    <Box
+                        component="img"
+                        sx={{
+                            width: { xs: "120px", sm: "180px" },
+                            height: "auto",
+                        }}
+                        src={LionBrand}
+                    />
+                </Grid>
+
+
+
+            </Grid>
+
+            <Typography variant="h3" sx={{
+                color: 'var(--highlight-color)',
+                typography: { sm: 'h3', xs: 'h5' },
+                mt: 3,
+            }}>
+                Endorsed and supported by
+            </Typography>
+            <Typography variant="h3" sx={{
+                color: 'var(--highlight-color)',
+                fontWeight: 'bold !important',
+                typography: { sm: 'h3', xs: 'h5' },
+            }}>
+                the Royal Thai Consulate-General, Sydney
+            </Typography>
+            <Box
+                component="img"
+                sx={{
+                    width: { xs: "80px", sm: "150px" },
+                    height: "auto",
+                }}
+                src={Consulate}
+            />
+
+
         </Box>
     </div>
 }
