@@ -137,7 +137,7 @@ function Committee() {
             EXECUTIVE MEMBERS
         </Typography>
 
-        <Grid container spacing={2} sx={{ mx: 3 }} rowSpacing={1}>
+        <Grid container spacing={2} sx={{ mx: 5 }} rowSpacing={1}>
             {executives.map((person) => (
                 <Grid size={{ xs: 12, sm: 6 }}>
                     <Card sx={{
@@ -186,7 +186,7 @@ function Committee() {
             WORKING GROUP
         </Typography>
 
-        <Grid container spacing={2} sx={{ mx: 3 }} rowSpacing={1}>
+        <Grid container spacing={2} sx={{ mx: 5 }} rowSpacing={1}>
             {
                 workings.map((person) => (
                     <Grid size={{ xs: 12, sm: 6 }}>
@@ -229,7 +229,7 @@ function Committee() {
             UNIVERSITY GROUP REPRESENTATIVES
         </Typography>
 
-        <Grid container spacing={2} sx={{ mx: 3 }} rowSpacing={1}>
+        <Grid container spacing={2} sx={{ mx: 5 }} rowSpacing={1}>
             {
                 unis.map((person) => (
                     <Grid size={{ xs: 12, sm: 6 }}>
@@ -287,13 +287,11 @@ function Committee() {
             ASSOCIATION CONSTITUTION
         </Typography>
 
-        <Box sx={{ my: 2, backgroundColor: 'var(--primary-color)', borderRadius: '20px', p: 3, mx: 3, }}>
+        <Box sx={{ my: 2, backgroundColor: 'var(--primary-color)', borderRadius: '20px', p: 3, mx: 5, }}>
             <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'white' }}>
                 TSA NSW Association Constitution
             </Typography>
-            <Typography sx={{ typography: { xs: 'body2', sm: 'body1' }, color: 'var(--text-color)', fontWeight: 'bold !important' }}>
-                Read the governing rules and structure of the Thai Students Associations of New South Wales Inc.
-            </Typography>
+            
             <Button href="https://drive.google.com/file/d/1QKvu1kM-tpEmrCHPkaCCtQ1BeH5Y17HE/view" target="_blank" variant="contained" sx={{
                 backgroundColor: 'white',
                 color: 'var(--highlight-color)',

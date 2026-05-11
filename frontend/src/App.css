@@ -7,6 +7,7 @@ body {
   --secondary-color: #A29A8D;
   --highlight-color: #555555;
   --text-color: #566CA5;
+  --tertiary-color: #ECEADE;
 
   background-color: var(--background-color);
   margin: 0%;

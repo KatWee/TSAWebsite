@@ -125,7 +125,7 @@ function AboutUs() {
                             p: 1, borderRadius: '20px'
                         }} />
                         <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
-                            CultuTyre
+                            Culture
                         </Typography>
                         <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, mt: 2, color: 'var(--highlight-color)' }}>
                             Celebrating Thai identity, traditions, and culture in everything we do.
