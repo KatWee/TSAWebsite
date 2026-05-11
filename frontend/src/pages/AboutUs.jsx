@@ -195,7 +195,7 @@ function AboutUs() {
                             borderColor: 'var(--secondary-color)',
                             boxShadow: '0',
                             textAlign: 'center',
-                            minHeight: { xs: '15vw', sm: 'auto' }
+                            minHeight: { xs: '15vw', md: 'auto' }
                         }}>
                             <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
                                 MQ
@@ -214,7 +214,7 @@ function AboutUs() {
                             borderColor: 'var(--secondary-color)',
                             boxShadow: '0',
                             textAlign: 'center',
-                            minHeight: { xs: '15vw', sm: 'auto' }
+                            minHeight: { xs: '15vw', md: 'auto' }
                         }}>
                             <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
                                 UNSW
@@ -233,7 +233,7 @@ function AboutUs() {
                             borderColor: 'var(--secondary-color)',
                             boxShadow: '0',
                             textAlign: 'center',
-                            minHeight: { xs: '15vw', sm: 'auto' }
+                            minHeight: { xs: '15vw', md: 'auto' }
                         }}>
                             <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
                                 UTS
@@ -252,7 +252,7 @@ function AboutUs() {
                             borderColor: 'var(--secondary-color)',
                             boxShadow: '0',
                             textAlign: 'center',
-                            minHeight: { xs: '15vw', sm: 'auto' }
+                            minHeight: { xs: '15vw', md: 'auto' }
                         }}>
                             <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
                                 USYD
@@ -281,7 +281,7 @@ function AboutUs() {
                             borderColor: 'var(--secondary-color)',
                             boxShadow: '0',
                             textAlign: 'center',
-                            minHeight: { xs: '15vw', sm: 'auto' }
+                            minHeight: { xs: '15vw', md: 'auto' }
                         }}>
                             <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
                                 University of Melbourne
@@ -300,7 +300,7 @@ function AboutUs() {
                             borderColor: 'var(--secondary-color)',
                             boxShadow: '0',
                             textAlign: 'center',
-                            minHeight: { xs: '15vw', sm: 'auto' }
+                            minHeight: { xs: '15vw', md: 'auto' }
                         }}>
                             <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
                                 University of Queensland

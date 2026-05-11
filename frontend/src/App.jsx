@@ -18,7 +18,7 @@ import { ThemeProvider, createTheme } from '@mui/material/styles';
 const theme = createTheme({
   typography: {
     allVariants: {
-      fontFamily: "IBM Plex Sans",
+      fontFamily: '"IBM Plex Sans", "Sarabun", sans-serif',
     },
   },
 });
