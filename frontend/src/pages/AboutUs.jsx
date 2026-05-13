@@ -339,7 +339,7 @@ function AboutUs() {
                 TSA NSW is a formally registered not-for-profit incorporated association in New South Wales.
             </Typography>
 
-            <Grid container spacing={1} sx={{ mt: 2, backgroundColor: 'var(--background-color)', borderRadius: '20px', p: 3, border: '1px solid var(--secondary-color)' }}>
+            <Grid container spacing={1} sx={{ mt: 2, backgroundColor: 'var(--tertiary-color)', borderRadius: '20px', p: 3 }}>
                 <Grid size={12}>
                     <Stack direction="row">
                         <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, color: 'var(--secondary-color)', fontWeight: 'bold !important' }}>
