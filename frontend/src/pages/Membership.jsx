@@ -39,197 +39,197 @@ const unis = [{
 function Membership() {
     return <div>
         <NavBar />
+        <Box sx={{ mt: 5 }}>
+            <Box sx={{
+                backgroundColor: 'var(--primary-color)',
+                color: 'white',
+                display: 'flex',
+                flexDirection: 'column',
+                px: 5,
+                py: 5,
+            }}>
+                <Typography sx={{ fontWeight: 'bold !important', typography: { sm: 'h2', xs: 'h4' } }}>Become a TSA NSW member</Typography>
+                <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, color: 'white', opacity: 0.8, mt: 4 }}>
+                    Join 350+ Thai students across New South Wales and unlock exclusive perks, events, and dining discounts.
+                </Typography>
+            </Box>
 
-        <Box sx={{
-            backgroundColor: 'var(--primary-color)',
-            color: 'white',
-            display: 'flex',
-            flexDirection: 'column',
-            px: 5,
-            py: 5,
-        }}>
-            <Typography sx={{ fontWeight: 'bold !important', typography: { sm: 'h2', xs: 'h4' } }}>Become a TSA NSW member</Typography>
-            <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, color: 'white', opacity: 0.8, mt: 4 }}>
-                Join 350+ Thai students across New South Wales and unlock exclusive perks, events, and dining discounts.
-            </Typography>
-        </Box>
+            <Box sx={{
+                color: 'var(--text-color)',
+                display: 'flex',
+                flexDirection: 'column',
+                px: 5,
+                py: 2,
+            }}>
 
-        <Box sx={{
-            color: 'var(--text-color)',
-            display: 'flex',
-            flexDirection: 'column',
-            px: 5,
-            py: 2,
-        }}>
-
-            <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--text-color)' }}>
-                MEMBERSHIP
-            </Typography>
-            <Grid container spacing={1} sx={{ mt: 2, justifyContent: 'center' }} rowSpacing={1}>
-                <Grid size={{ xs: 12, sm: 4 }} sx={{
-                    display: 'flex',
-                    justifyContent: 'left',
-                }}>
-                    <Card sx={{
-                        backgroundColor: 'var(--background-color)',
-                        p: 3,
-                        border: '1px solid var(--secondary-color)',
-                        borderRadius: '20px',
-                        borderColor: 'var(--secondary-color)',
-                        boxShadow: '0',
-                        minHeight: '10vw'
+                <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--text-color)' }}>
+                    MEMBERSHIP
+                </Typography>
+                <Grid container spacing={1} sx={{ mt: 2, justifyContent: 'center' }} rowSpacing={1}>
+                    <Grid size={{ xs: 12, sm: 4 }} sx={{
+                        display: 'flex',
+                        justifyContent: 'left',
                     }}>
-                        <ConfirmationNumberIcon sx={{
-                            fontSize: { xs: '2rem', sm: '3rem' }, backgroundColor: 'var(--primary-color)', color: 'white',
-                            p: 1, borderRadius: '20px'
-                        }} />
-                        <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
-                            Discounted event tickets
-                        </Typography>
-                        <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, mt: 2, color: 'var(--text-color)' }}>
-                            Member pricing on all TSA NSW events throughout the year.
-                        </Typography>
-                    </Card>
-                </Grid>
-                <Grid size={{ xs: 12, sm: 4 }} sx={{
-                    display: 'flex',
-                    justifyContent: 'left',
-                }}>
-                    <Card sx={{
-                        backgroundColor: 'var(--background-color)',
-                        p: 3,
-                        border: '1px solid var(--secondary-color)',
-                        borderRadius: '20px',
-                        borderColor: 'var(--secondary-color)',
-                        boxShadow: '0',
-                        minHeight: '10vw'
-                    }}>
-                        <StarIcon sx={{
-                            fontSize: { xs: '2rem', sm: '3rem' }, backgroundColor: 'var(--primary-color)', color: 'white',
-                            p: 1, borderRadius: '20px'
-                        }} />
-                        <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
-                            Exclusive member events
-                        </Typography>
-                        <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, mt: 2, color: 'var(--text-color)' }}>
-                            Private gatherings and experiences open to members only.
-                        </Typography>
-                    </Card>
-                </Grid>
-                <Grid size={{ xs: 12, sm: 4 }} sx={{
-                    display: 'flex',
-                    justifyContent: 'left',
-                }}>
-                    <Card sx={{
-                        backgroundColor: 'var(--background-color)',
-                        p: 3,
-                        border: '1px solid var(--secondary-color)',
-                        borderRadius: '20px',
-                        borderColor: 'var(--secondary-color)',
-                        boxShadow: '0',
-                        minHeight: '10vw'
-                    }}>
-                        <LocalDiningIcon sx={{
-                            fontSize: { xs: '2rem', sm: '3rem' }, backgroundColor: 'var(--primary-color)', color: 'white',
-                            p: 1, borderRadius: '20px'
-                        }} />
-                        <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
-                            Thai Foodie Pass
-                        </Typography>
-                        <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, mt: 2, color: 'var(--text-color)' }}>
-                            Dining & drinks discounts at partner Thai restaurants across NSW.
-                        </Typography>
-                    </Card>
-                </Grid>
-            </Grid>
-        </Box>
-
-        <Box sx={{ my: 2, backgroundColor: 'var(--primary-color)', borderRadius: '20px', p: 3, mx: 5, }}>
-            <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'white' }}>
-                Thai Foodie Pass - included with your membership
-            </Typography>
-            <Typography sx={{ typography: { xs: 'body2', sm: 'body1' }, color: 'white', opacity: 0.8, fontWeight: 'bold !important' }}>
-                Show your TSA NSW membership card at any partner restaurant to unlock exclusive discounts on food and drinks. All partner restaurants will be featured on the Map launching June 2026 - your guide to authentic Thai dining across NSW
-            </Typography>
-        </Box>
-
-        <Divider variant="middle" sx={{ my: 3, mx: 10, borderWidth: '1px' }} />
-
-        <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--secondary-color)', mx: 5 }}>
-            APPLY THROUGH YOUR UNIVERSITY THAI SOCIETY
-        </Typography>
-
-        <Grid container spacing={2} sx={{ mx: 5, my: 3 }} rowSpacing={1}>
-            {unis.map((uni) => (
-                <Grid size={{ xs: 12, sm: 6 }}>
-                    <Card sx={{
-                        backgroundColor: 'var(--background-color)',
-                        border: '1px solid var(--secondary-color)',
-                        borderRadius: '20px',
-                        borderColor: 'var(--secondary-color)',
-                        boxShadow: '0',
-                        minHeight: { xs: '35vw', md: 'auto' }
-                    }}>
-                        <CardActionArea href={uni.link} target="_blank" sx={{ p: 3, }}>
-                            <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, color: 'var(--secondary-color)', fontWeight: 'bold !important' }}>
-                                {uni.uni}
-                            </Typography>
+                        <Card sx={{
+                            backgroundColor: 'var(--background-color)',
+                            p: 3,
+                            border: '1px solid var(--secondary-color)',
+                            borderRadius: '20px',
+                            borderColor: 'var(--secondary-color)',
+                            boxShadow: '0',
+                            minHeight: '10vw'
+                        }}>
+                            <ConfirmationNumberIcon sx={{
+                                fontSize: { xs: '2rem', sm: '3rem' }, backgroundColor: 'var(--primary-color)', color: 'white',
+                                p: 1, borderRadius: '20px'
+                            }} />
                             <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
-                                {uni.uni_fullname}
+                                Discounted event tickets
                             </Typography>
-
-                            <Divider sx={{ my: 1, borderWidth: '1px' }} />
-
-                            <Typography sx={{
-                                typography: { xs: 'body1', sm: 'h5' },
-                                fontWeight: 'bold !important',
-                                color: 'var(--primary-color)',
-                            }}>
-                                {uni.club}
+                            <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, mt: 2, color: 'var(--text-color)' }}>
+                                Member pricing on all TSA NSW events throughout the year.
                             </Typography>
-                            <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--secondary-color)' }}>
-                                Link to apply
+                        </Card>
+                    </Grid>
+                    <Grid size={{ xs: 12, sm: 4 }} sx={{
+                        display: 'flex',
+                        justifyContent: 'left',
+                    }}>
+                        <Card sx={{
+                            backgroundColor: 'var(--background-color)',
+                            p: 3,
+                            border: '1px solid var(--secondary-color)',
+                            borderRadius: '20px',
+                            borderColor: 'var(--secondary-color)',
+                            boxShadow: '0',
+                            minHeight: '10vw'
+                        }}>
+                            <StarIcon sx={{
+                                fontSize: { xs: '2rem', sm: '3rem' }, backgroundColor: 'var(--primary-color)', color: 'white',
+                                p: 1, borderRadius: '20px'
+                            }} />
+                            <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
+                                Exclusive member events
                             </Typography>
-                        </CardActionArea>
-
-                    </Card>
+                            <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, mt: 2, color: 'var(--text-color)' }}>
+                                Private gatherings and experiences open to members only.
+                            </Typography>
+                        </Card>
+                    </Grid>
+                    <Grid size={{ xs: 12, sm: 4 }} sx={{
+                        display: 'flex',
+                        justifyContent: 'left',
+                    }}>
+                        <Card sx={{
+                            backgroundColor: 'var(--background-color)',
+                            p: 3,
+                            border: '1px solid var(--secondary-color)',
+                            borderRadius: '20px',
+                            borderColor: 'var(--secondary-color)',
+                            boxShadow: '0',
+                            minHeight: '10vw'
+                        }}>
+                            <LocalDiningIcon sx={{
+                                fontSize: { xs: '2rem', sm: '3rem' }, backgroundColor: 'var(--primary-color)', color: 'white',
+                                p: 1, borderRadius: '20px'
+                            }} />
+                            <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
+                                Thai Foodie Pass
+                            </Typography>
+                            <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, mt: 2, color: 'var(--text-color)' }}>
+                                Dining & drinks discounts at partner Thai restaurants across NSW.
+                            </Typography>
+                        </Card>
+                    </Grid>
                 </Grid>
-            ))}
-        </Grid>
+            </Box>
 
-        <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, color: 'var(--secondary-color)', fontWeight: 'bold !important', mx: 5 }}>
-            Not at one of these universities? Contact <Box component="span" sx={{ color: 'var(--primary-color)' }}>TSA NSW</Box> directly to find out about membership options available to you
-        </Typography>
+            <Box sx={{ my: 2, backgroundColor: 'var(--primary-color)', borderRadius: '20px', p: 3, mx: 5, }}>
+                <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'white' }}>
+                    Thai Foodie Pass - included with your membership
+                </Typography>
+                <Typography sx={{ typography: { xs: 'body2', sm: 'body1' }, color: 'white', opacity: 0.8, fontWeight: 'bold !important' }}>
+                    Show your TSA NSW membership card at any partner restaurant to unlock exclusive discounts on food and drinks. All partner restaurants will be featured on the Map launching June 2026 - your guide to authentic Thai dining across NSW
+                </Typography>
+            </Box>
 
-        <Divider variant="middle" sx={{ my: 3, mx: 10, borderWidth: '1px' }} />
+            <Divider variant="middle" sx={{ my: 3, mx: 10, borderWidth: '1px' }} />
 
-        <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--secondary-color)', mx: 5 }}>
-            HOW TO JOIN
-        </Typography>
+            <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--secondary-color)', mx: 5 }}>
+                APPLY THROUGH YOUR UNIVERSITY THAI SOCIETY
+            </Typography>
 
-        <Box sx={{mx: 5, mb:3}} >
-            <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--primary-color)',  }}>
-                1.Find your university's Thai society
+            <Grid container spacing={2} sx={{ mx: 5, my: 3 }} rowSpacing={1}>
+                {unis.map((uni) => (
+                    <Grid size={{ xs: 12, sm: 6 }}>
+                        <Card sx={{
+                            backgroundColor: 'var(--background-color)',
+                            border: '1px solid var(--secondary-color)',
+                            borderRadius: '20px',
+                            borderColor: 'var(--secondary-color)',
+                            boxShadow: '0',
+                            minHeight: { xs: '35vw', md: 'auto' }
+                        }}>
+                            <CardActionArea href={uni.link} target="_blank" sx={{ p: 3, }}>
+                                <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, color: 'var(--secondary-color)', fontWeight: 'bold !important' }}>
+                                    {uni.uni}
+                                </Typography>
+                                <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--primary-color)' }}>
+                                    {uni.uni_fullname}
+                                </Typography>
+
+                                <Divider sx={{ my: 1, borderWidth: '1px' }} />
+
+                                <Typography sx={{
+                                    typography: { xs: 'body1', sm: 'h5' },
+                                    fontWeight: 'bold !important',
+                                    color: 'var(--primary-color)',
+                                }}>
+                                    {uni.club}
+                                </Typography>
+                                <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, fontWeight: 'bold !important', color: 'var(--secondary-color)' }}>
+                                    Link to apply
+                                </Typography>
+                            </CardActionArea>
+
+                        </Card>
+                    </Grid>
+                ))}
+            </Grid>
+
+            <Typography sx={{ typography: { xs: 'body1', sm: 'h5' }, color: 'var(--secondary-color)', fontWeight: 'bold !important', mx: 5 }}>
+                Not at one of these universities? Contact <Box component="span" sx={{ color: 'var(--primary-color)' }}>TSA NSW</Box> directly to find out about membership options available to you
             </Typography>
-            <Typography sx={{ typography: { xs: 'h6', sm: 'h5' }, color: 'var(--secondary-color)'}}>
-                Locate your society from the list above - each one manages TSA NSW membership for their campus.
+
+            <Divider variant="middle" sx={{ my: 3, mx: 10, borderWidth: '1px' }} />
+
+            <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--secondary-color)', mx: 5 }}>
+                HOW TO JOIN
             </Typography>
-            <Divider sx={{ my: 1, borderWidth: '1px' }} />
-            <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--primary-color)',  }}>
-                2.Reach out and apply
-            </Typography>
-            <Typography sx={{ typography: { xs: 'h6', sm: 'h5' }, color: 'var(--secondary-color)'}}>
-                Contact the society directly through thier social media or email to begin your membership application
-            </Typography>
-            <Divider sx={{ my: 1, borderWidth: '1px' }} />
-            <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--primary-color)',  }}>
-                3.Receive your membership
-            </Typography>
-            <Typography sx={{ typography: { xs: 'h6', sm: 'h5' }, color: 'var(--secondary-color)'}}>
-                Once approved, you'll recieve your TSA NSW membership card and access to all benefits including the Thai Foodie Pass.
-            </Typography>
+
+            <Box sx={{ mx: 5, mb: 3 }} >
+                <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--primary-color)', }}>
+                    1.Find your university's Thai society
+                </Typography>
+                <Typography sx={{ typography: { xs: 'h6', sm: 'h5' }, color: 'var(--secondary-color)' }}>
+                    Locate your society from the list above - each one manages TSA NSW membership for their campus.
+                </Typography>
+                <Divider sx={{ my: 1, borderWidth: '1px' }} />
+                <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--primary-color)', }}>
+                    2.Reach out and apply
+                </Typography>
+                <Typography sx={{ typography: { xs: 'h6', sm: 'h5' }, color: 'var(--secondary-color)' }}>
+                    Contact the society directly through thier social media or email to begin your membership application
+                </Typography>
+                <Divider sx={{ my: 1, borderWidth: '1px' }} />
+                <Typography sx={{ typography: { xs: 'h5', sm: 'h4' }, fontWeight: 'bold !important', color: 'var(--primary-color)', }}>
+                    3.Receive your membership
+                </Typography>
+                <Typography sx={{ typography: { xs: 'h6', sm: 'h5' }, color: 'var(--secondary-color)' }}>
+                    Once approved, you'll recieve your TSA NSW membership card and access to all benefits including the Thai Foodie Pass.
+                </Typography>
+            </Box>
         </Box>
-
     </div>
 }
 export default Membership
