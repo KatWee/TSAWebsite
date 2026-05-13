@@ -84,7 +84,7 @@ function ResponsiveNavBar() {
     };
 
     return (
-        <AppBar position="inherit" elevation={0} sx={{
+        <AppBar position="fixed" elevation={1} sx={{
             backgroundColor: 'var(--background-color)',
             color: 'var(--secondary-color)',
             fontFamily: "{'IBM Plex Sans', 'sans-serif'}",
