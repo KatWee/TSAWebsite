@@ -139,7 +139,7 @@ function Committee() {
 
             <Grid container spacing={2} sx={{ mx: 5 }} rowSpacing={1}>
                 {executives.map((person) => (
-                    <Grid size={{ xs: 12, sm: 6 }}>
+                    <Grid size={{ xs: 12, sm: 6 }} key={person.name}>
                         <Card sx={{
                             backgroundColor: 'var(--background-color)',
                             p: 3,
@@ -189,7 +189,7 @@ function Committee() {
             <Grid container spacing={2} sx={{ mx: 5 }} rowSpacing={1}>
                 {
                     workings.map((person) => (
-                        <Grid size={{ xs: 12, sm: 6 }}>
+                        <Grid size={{ xs: 12, sm: 6 }} key={person.name}>
                             <Card sx={{
                                 backgroundColor: 'var(--background-color)',
                                 p: 3,
@@ -232,7 +232,7 @@ function Committee() {
             <Grid container spacing={2} sx={{ mx: 5 }} rowSpacing={1}>
                 {
                     unis.map((person) => (
-                        <Grid size={{ xs: 12, sm: 6 }}>
+                        <Grid size={{ xs: 12, sm: 6 }} key={person.name}>
                             <Card sx={{
                                 backgroundColor: 'var(--background-color)',
                                 p: 3,

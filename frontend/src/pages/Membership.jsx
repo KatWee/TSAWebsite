@@ -161,7 +161,7 @@ function Membership() {
 
             <Grid container spacing={2} sx={{ mx: 5, my: 3 }} rowSpacing={1}>
                 {unis.map((uni) => (
-                    <Grid size={{ xs: 12, sm: 6 }}>
+                    <Grid size={{ xs: 12, sm: 6 }} key={uni.uni}>
                         <Card sx={{
                             backgroundColor: 'var(--background-color)',
                             border: '1px solid var(--secondary-color)',
