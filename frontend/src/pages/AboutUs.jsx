@@ -1,12 +1,6 @@
 import NavBar from "../components/NavBar"
 
-import Box from '@mui/material/Box';
-import Typography from '@mui/material/Typography';
-import Divider from '@mui/material/Divider';
-import Grid from '@mui/material/Grid';
-import Card from '@mui/material/Card';
-import Stack from '@mui/material/Stack';
-
+import {Box, Typography, Stack, Divider, Grid, Card} from '@mui/material';
 import GroupIcon from '@mui/icons-material/Group';
 import CelebrationIcon from '@mui/icons-material/Celebration';
 import LiveHelpIcon from '@mui/icons-material/LiveHelp';

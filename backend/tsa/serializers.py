@@ -16,7 +16,15 @@ class MyTokenObtainPairSerializer(TokenObtainPairSerializer):
         username = attrs.get(self.username_field)
         if isinstance(username, str):
             attrs[self.username_field] = username.lower()
-        return super().validate(attrs)
+        data = super().validate(attrs)
+        data["display_name"] = self.user.display_name
+        return data
+    
+    @classmethod
+    def get_token(cls, user):
+        token = super().get_token(user)
+        token["display_name"] = user.display_name
+        return token
 
 class UniSerializer(serializers.ModelSerializer):
     class Meta:

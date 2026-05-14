@@ -2,15 +2,17 @@ import {useState} from "react"
 import api from "../api"
 import { useNavigate } from "react-router-dom"
 import { ACCES_TOKEN, REFRESH_TOKEN } from "../constants"
-import "../styles/LoginForm.css"
 import LoadingIndicator from "./LoadingIndicator"
 
 function LoginForm({route, method}) {
     const [email, setEmail] = useState("")
     const [password, setPassword] = useState("")
     const [loading, setLoading] = useState(false)
+
     const navigate = useNavigate()
+
     const name = method === "login" ? "Login" : "Register"
+
     const handleSubmit = async (e) => {
         setLoading(true);
         e.preventDefault();
@@ -32,7 +34,11 @@ function LoginForm({route, method}) {
             setLoading(false)
         }
     }
-    return <form onSubmit={handleSubmit} className="form-container">
+    return <div>
+        
+
+        
+        <form onSubmit={handleSubmit} className="form-container">
         <h1>{name}</h1>
         <input 
             className = "form-input"
@@ -53,5 +59,7 @@ function LoginForm({route, method}) {
             {name}
         </button>
     </form>
+    </div> 
+    
 }
 export default LoginForm

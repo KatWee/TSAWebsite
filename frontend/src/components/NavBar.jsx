@@ -1,22 +1,12 @@
 import * as React from 'react';
-import AppBar from '@mui/material/AppBar';
-import Box from '@mui/material/Box';
-import Toolbar from '@mui/material/Toolbar';
-import IconButton from '@mui/material/IconButton';
-import Typography from '@mui/material/Typography';
-import Menu from '@mui/material/Menu';
+
+import { AppBar, Box, Toolbar, IconButton, Typography, Container, Avatar, Button, Tooltip } from '@mui/material';
+import { Menu, MenuItem } from '@mui/material';
+import { List, ListItemButton, ListItem, ListItemText } from '@mui/material';
 import MenuIcon from '@mui/icons-material/Menu';
-import Container from '@mui/material/Container';
-import Avatar from '@mui/material/Avatar';
-import Button from '@mui/material/Button';
-import Tooltip from '@mui/material/Tooltip';
-import MenuItem from '@mui/material/MenuItem';
-import AdbIcon from '@mui/icons-material/Adb';
-import List from '@mui/material/List';
-import ListItemButton from '@mui/material/ListItemButton';
-import ListItem from '@mui/material/ListItem';
-import ListItemText from '@mui/material/ListItemText';
 import Drawer from '@mui/material/Drawer';
+import { jwtDecode } from 'jwt-decode';
+import { ACCES_TOKEN } from "../constants";
 
 import Logo from "../assets/tsaBlackLogo.png";
 
@@ -48,13 +38,38 @@ const pages = [
         link: '/contactus'
     }
 ];
-const settings = ['My Profile', 'My Ticket', 'Logout'];
+const settings = [
+    {
+        name: 'My Profile',
+        link: '/logout'
+    }, {
+        name: 'My Ticket',
+        link: '/logout'
+    }, {
+        name: 'Logout',
+        link: '/logout'
+    },];
 
 function ResponsiveNavBar() {
     const [anchorElNav, setAnchorElNav] = React.useState(null);
     const [anchorElUser, setAnchorElUser] = React.useState(null);
 
     const [open, setOpen] = React.useState(false);
+    const isLoggedIn = Boolean(localStorage.getItem(ACCES_TOKEN));
+
+    const getDisplayName = () => {
+        const token = localStorage.getItem(ACCES_TOKEN);
+        if (!token) return null;
+        try {
+            const decoded = jwtDecode(token);
+            console.log(decoded);
+            return decoded.preferred_name || decoded.display_name || decoded.preferredName || null;
+        } catch (error) {
+            return null;
+        }
+    };
+
+    const displayName = getDisplayName();
 
     const toggleDrawer = (newOpen) => () => {
         setOpen(newOpen);
@@ -69,7 +84,6 @@ function ResponsiveNavBar() {
                             <ListItemText primary={page.name} />
                         </ListItem>
                     </ListItemButton>
-
                 ))}
             </List>
         </Box>
@@ -122,14 +136,14 @@ function ResponsiveNavBar() {
                             {DrawerList}
                         </Drawer>
                     </Box>
-                    
+
                     <Box
                         component="img"
                         sx={{
                             maxHeight: 40,
                             maxWidth: 120,
-                            display: { xs: 'flex', md: 'none' }, 
-                            mr: 1 ,
+                            display: { xs: 'flex', md: 'none' },
+                            mr: 1,
                         }}
                         alt="TSA NSW"
                         src={Logo}
@@ -140,13 +154,13 @@ function ResponsiveNavBar() {
                         component="a"
                         href="#app-bar-with-responsive-menu"
                         sx={{
-                        mr: 2,
-                        mt: 2,
-                        display: { xs: 'flex', md: 'none' },
-                        flexGrow: 1,
-                        color: 'black',
-                        textDecoration: 'none',
-                        fontFamily: "{'IBM Plex Sans', 'sans-serif'}",
+                            mr: 2,
+                            mt: 2,
+                            display: { xs: 'flex', md: 'none' },
+                            flexGrow: 1,
+                            color: 'black',
+                            textDecoration: 'none',
+                            fontFamily: "{'IBM Plex Sans', 'sans-serif'}",
                         }}
                     >
                         TSA NSW
@@ -163,34 +177,48 @@ function ResponsiveNavBar() {
                             </Button>
                         ))}
                     </Box>
-                    <Box sx={{ flexGrow: 0 }}>
-                        <Tooltip title="Open settings">
-                            <IconButton onClick={handleOpenUserMenu} sx={{ p: 0 }}>
-                                <Avatar alt="Remy Sharp" src="/static/images/avatar/2.jpg" />
-                            </IconButton>
-                        </Tooltip>
-                        <Menu
-                            sx={{ mt: '45px' }}
-                            id="menu-appbar"
-                            anchorEl={anchorElUser}
-                            anchorOrigin={{
-                                vertical: 'top',
-                                horizontal: 'right',
-                            }}
-                            keepMounted
-                            transformOrigin={{
-                                vertical: 'top',
-                                horizontal: 'right',
-                            }}
-                            open={Boolean(anchorElUser)}
-                            onClose={handleCloseUserMenu}
-                        >
-                            {settings.map((setting) => (
-                                <MenuItem key={setting} onClick={handleCloseUserMenu}>
-                                    <Typography sx={{ textAlign: 'center' }}>{setting}</Typography>
-                                </MenuItem>
-                            ))}
-                        </Menu>
+
+                    <Box sx={{ flexGrow: 0, display: 'flex', alignItems: 'center' }}>
+                        {isLoggedIn ? (
+                            <>
+                                {displayName && (
+                                    <Typography sx={{ mr: 1, color: 'var(--secondary-color)', fontWeight: 600, display:{xs:'none', sm:'block'} }}>
+                                        {displayName}
+                                    </Typography>
+                                )}
+                                <Tooltip title="Open settings">
+                                    <IconButton onClick={handleOpenUserMenu} sx={{ p: 0, display: 'flex', alignItems: 'center' }}>
+                                        <Avatar alt={displayName} src="/static/images/avatar/2.jpg" />
+                                    </IconButton>
+                                </Tooltip>
+                                <Menu
+                                    sx={{ mt: '45px' }}
+                                    id="menu-appbar"
+                                    anchorEl={anchorElUser}
+                                    anchorOrigin={{
+                                        vertical: 'top',
+                                        horizontal: 'right',
+                                    }}
+                                    keepMounted
+                                    transformOrigin={{
+                                        vertical: 'top',
+                                        horizontal: 'right',
+                                    }}
+                                    open={Boolean(anchorElUser)}
+                                    onClose={handleCloseUserMenu}
+                                >
+                                    {settings.map((setting) => (
+                                        <MenuItem component="a" key={setting.name} onClick={handleCloseUserMenu} href={setting.link}>
+                                            <Typography sx={{ textAlign: 'center' }}>{setting.name}</Typography>
+                                        </MenuItem>
+                                    ))}
+                                </Menu>
+                            </>
+                        ) : (
+                            <Button color="inherit" href="/login" sx={{ textTransform: 'none' }}>
+                                Login
+                            </Button>
+                        )}
                     </Box>
                 </Toolbar>
             </Container>

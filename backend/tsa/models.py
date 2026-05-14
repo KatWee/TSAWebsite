@@ -68,9 +68,19 @@ class TSAUser(AbstractUser):
     status = models.CharField(max_length=1, choices=Status.choices, default=Status.PENDING,)
     role = models.CharField(max_length=1, choices=Role.choices, default=Role.GUEST,)
 
-    def __str__(self):
+    @property
+    def display_name(self):
         if self.preferred_name:
-            return f"{self.preferred_name} ({self.email})"
-        if self.first_name or self.last_name:
-            return f"{self.first_name} {self.last_name}".strip()
+            return self.preferred_name
+        if self.first_name:
+            return self.first_name
         return self.email
+
+    def __str__(self):
+        if self.uni:
+            if self.preferred_name:
+                return f"{self.preferred_name} {self.uni.name}".strip()
+            else: 
+                return f"{self.first_name} {self.uni.name}".strip()
+        else:
+            return f"{self.first_name} {self.last_name}".strip()

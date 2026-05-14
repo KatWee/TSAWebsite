@@ -1,12 +1,6 @@
 import NavBar from "../components/NavBar";
 
-import Box from '@mui/material/Box';
-import Typography from '@mui/material/Typography';
-import Divider from '@mui/material/Divider';
-import Grid from '@mui/material/Grid';
-import Card from '@mui/material/Card';
-import Stack from '@mui/material/Stack';
-import Button from "@mui/material/Button";
+import {Box, Typography, Stack, Divider, Grid, Card, Button} from '@mui/material';
 
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 

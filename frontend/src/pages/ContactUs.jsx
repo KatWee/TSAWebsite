@@ -1,9 +1,6 @@
 import NavBar from "../components/NavBar"
 
-import Box from '@mui/material/Box';
-import Typography from '@mui/material/Typography';
-import Card from '@mui/material/Card';
-import Grid from '@mui/material/Grid';
+import {Box, Typography, Grid, Card} from '@mui/material';
 
 import MQ from "../assets/mqthai.png";
 import UNSW from "../assets/tss.png";
